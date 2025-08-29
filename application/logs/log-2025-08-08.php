@@ -1,0 +1,217 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-08-08 07:13:32 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:32 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:32 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:32 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:32 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:32 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:34 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:34 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:34 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:13:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:43:51 --> Query error: Table 'tet_db.centerspoc_details' doesn't exist - Invalid query: SELECT count(*) as totcount
+FROM `CenterSPOC_Details` as `cd`
+WHERE `cd`.`cnid` = '93'
+ERROR - 2025-08-08 07:20:54 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:20:54 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:20:54 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:20:57 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:20:57 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:20:57 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:20:57 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:20:57 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:20:57 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:21:06 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:21:06 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:21:06 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:21:06 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:21:06 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:21:06 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:24:05 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:24:05 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:24:05 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:24:05 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:24:05 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:24:05 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:00:08 --> Query error: Table 'tet_db.centerspoc_details' doesn't exist - Invalid query: SELECT count(*) as totcount
+FROM `CenterSPOC_Details` as `cd`
+WHERE `cd`.`cnid` = '61'
+ERROR - 2025-08-08 11:05:16 --> Query error: Table 'tet_db.centerspoc_details' doesn't exist - Invalid query: SELECT count(*) as totcount
+FROM `CenterSPOC_Details` as `cd`
+WHERE `cd`.`cnid` = '247'
+ERROR - 2025-08-08 07:36:24 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:36:24 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:36:24 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:36:24 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:36:24 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 07:36:24 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:42:29 --> Query error: Table 'tet_db.centerspoc_details' doesn't exist - Invalid query: SELECT count(*) as totcount
+FROM `CenterSPOC_Details` as `cd`
+WHERE `cd`.`cnid` = '352'
+ERROR - 2025-08-08 11:43:36 --> Query error: Table 'tet_db.centerspoc_details' doesn't exist - Invalid query: SELECT count(*) as totcount
+FROM `CenterSPOC_Details` as `cd`
+WHERE `cd`.`cnid` = '459'
+ERROR - 2025-08-08 09:04:49 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:04:49 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:04:49 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:04:49 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:04:49 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:04:49 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:38:23 --> Query error: Table 'tet_db.centerspoc_details' doesn't exist - Invalid query: SELECT count(*) as totcount
+FROM `CenterSPOC_Details` as `cd`
+WHERE `cd`.`cnid` = '145'
+ERROR - 2025-08-08 09:18:39 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:18:39 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:18:39 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:08 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:08 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:08 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:12 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:12 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:12 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:25 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:25 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:25 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:29 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:29 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:19:29 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:21:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:21:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:21:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:21:53 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:21:53 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:21:53 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:25:57 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:25:57 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:25:57 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:26:15 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:26:15 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:26:15 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:03 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:03 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:03 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:04 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:04 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:04 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:12 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:12 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:12 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:12 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:12 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:28:12 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:30:11 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:30:15 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:30:23 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:46:46 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:46:46 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:56:16 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:56:16 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:57:04 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:57:04 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:57:24 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:57:24 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:58:15 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 09:58:15 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:01:27 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:01:27 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:02:05 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:02:05 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:02:06 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:02:06 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:09:49 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:09:49 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:10:21 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:10:21 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:10:44 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:10:44 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:11:25 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:11:25 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:14 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:14 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:56 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:56 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:58 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:58 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:58 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:58 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:59 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:59 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:59 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:12:59 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:13:00 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:13:00 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:14:03 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:14:03 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:15:00 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:15:00 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:15:01 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:15:01 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:20:28 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:20:28 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:20:29 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:20:29 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:20:45 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:20:45 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:21:34 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:21:34 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:21:39 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:21:39 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:21:41 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:21:41 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:27:00 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:27:00 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:27:04 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 10:27:04 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:20:16 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:20:16 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:20:28 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:20:28 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:20:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:20:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:51:14 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:51:14 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:51:39 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:51:39 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:52:32 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:52:32 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:53:25 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:53:25 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:53:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:53:37 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:53:53 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 11:53:53 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:03:35 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:03:35 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:04:01 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:04:01 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:09:36 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:09:36 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:10:29 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:10:29 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:10:29 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:10:42 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:10:42 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:10:42 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:10:42 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:36:19 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:36:19 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:36:40 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:36:40 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:36:40 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 12:36:40 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 13:02:19 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 13:02:19 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 13:19:43 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 13:19:43 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 13:19:43 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 13:19:43 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 13:20:38 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 13:20:38 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 15:17:39 --> 404 Page Not Found: /index
+ERROR - 2025-08-08 15:17:55 --> 404 Page Not Found: /index

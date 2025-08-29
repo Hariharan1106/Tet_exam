@@ -1,0 +1,16 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2024-03-21 18:11:25 --> Severity: error --> Exception: Too few arguments to function Admin::get_profile(), 0 passed in C:\xampp\htdocs\iwork\system\core\CodeIgniter.php on line 532 and exactly 1 expected C:\xampp\htdocs\iwork\application\modules\admin\controllers\Admin.php 388
+ERROR - 2024-03-21 18:11:31 --> Query error: Column 'e_id' cannot be null - Invalid query: INSERT INTO `login_log` (`e_id`, `description`, `location`, `login_time`, `logout_time`, `status`) VALUES (NULL, 'User  Logged Out on 2024 Mar 21 18 11 31', NULL, '0', '2024-03-21 18:11:31', '0')
+ERROR - 2024-03-21 18:15:14 --> Query error: Column 'e_id' cannot be null - Invalid query: INSERT INTO `login_log` (`e_id`, `description`, `location`, `login_time`, `logout_time`, `status`) VALUES (NULL, 'User INET0143 Logged Out on 2024 Mar 21 18 15 14', 'Chennai', '0', '2024-03-21 18:15:14', '0')
+ERROR - 2024-03-21 18:33:05 --> Severity: Warning --> Illegal string offset 'emp_name' C:\xampp\htdocs\iwork\application\modules\admin\views\user_reports.php 70
+ERROR - 2024-03-21 18:36:53 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) C:\xampp\htdocs\iwork\application\modules\admin\views\user_reports.php 69
+ERROR - 2024-03-21 18:37:31 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) C:\xampp\htdocs\iwork\application\modules\admin\views\user_reports.php 69
+ERROR - 2024-03-21 18:37:32 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) C:\xampp\htdocs\iwork\application\modules\admin\views\user_reports.php 69
+ERROR - 2024-03-21 18:37:41 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) C:\xampp\htdocs\iwork\application\modules\admin\views\user_reports.php 69
+ERROR - 2024-03-21 18:38:27 --> Severity: error --> Exception: syntax error, unexpected 'else' (T_ELSE) C:\xampp\htdocs\iwork\application\modules\admin\views\user_reports.php 68
+ERROR - 2024-03-21 18:43:16 --> Severity: error --> Exception: Too few arguments to function Admin_model::get_activity_list(), 0 passed in C:\xampp\htdocs\iwork\application\modules\admin\controllers\Admin.php on line 1856 and exactly 1 expected C:\xampp\htdocs\iwork\application\modules\admin\models\Admin_model.php 141
+ERROR - 2024-03-21 18:51:58 --> Severity: error --> Exception: Too few arguments to function Admin_model::get_activity_list(), 0 passed in C:\xampp\htdocs\iwork\application\modules\admin\controllers\Admin.php on line 1856 and exactly 1 expected C:\xampp\htdocs\iwork\application\modules\admin\models\Admin_model.php 141
+ERROR - 2024-03-21 18:55:16 --> Severity: error --> Exception: Call to undefined method Admin_model::get_activity_details() C:\xampp\htdocs\iwork\application\modules\admin\controllers\Admin.php 1887
+ERROR - 2024-03-21 18:58:33 --> Severity: error --> Exception: Call to undefined method Admin_model::get_activity_details() C:\xampp\htdocs\iwork\application\modules\admin\controllers\Admin.php 1907
+ERROR - 2024-03-21 18:59:23 --> Severity: error --> Exception: Call to undefined method Admin_model::get_activity_details() C:\xampp\htdocs\iwork\application\modules\admin\controllers\Admin.php 1907
